@@ -236,7 +236,6 @@ nmap -sV 192.168.56.50
 | UAC a pedir conta de domínio inexistente no Windows | VM reaproveitada de outro projeto, ligada a um domínio | Instalação limpa do Windows 11 com conta local |
 | Ubuntu sem rede do laboratório | Netplan com IP e gateway de outra rede (`192.168.20.0/24`) | Reescrita do Netplan para DHCP no NAT e IP fixo na host-only |
 | Teclado em US nas VMs (`/` dava `&`) | Layout por defeito | `dpkg-reconfigure` / `localectl set-keymap pt` |
-| Comandos Git a falhar com "not a git repository" | Comandos executados fora da pasta do repositório | Navegar para a pasta correta (com aspas, por causa dos espaços) |
 
 ## Segurança do laboratório
 
@@ -256,13 +255,6 @@ Cada VM tem um snapshot `Clean-Lab-Network`, com a rede já configurada e antes 
 - Reaproveitar VMs de outros projetos traz configurações escondidas (domínios, IPs, rotas). Para um portefólio reprodutível, uma instalação limpa compensa.
 - Cada distribuição configura a rede de forma diferente (NetworkManager, `systemd-networkd`, Netplan, `/etc/network/interfaces`). Identificar primeiro qual está em uso poupa tempo.
 - Confirmar interfaces pelo endereço MAC é mais fiável do que pelo nome (`eth0`, `enp0s3`).
-- Os erros mais frequentes foram de escrita (nomes de serviços e ficheiros). Autocompletar com Tab evita-os.
-- Fazer commits pequenos e frequentes cria um histórico que mostra o progresso real.
-
-## O que faria diferente
-
-- Criar os snapshots logo após a instalação de cada VM, antes de qualquer configuração.
-- Automatizar a configuração de rede com scripts, para facilitar a reprodução do laboratório.
 
 ## Próximos passos: Fase 2
 
