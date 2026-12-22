@@ -7,7 +7,7 @@ Laboratório doméstico de cibersegurança com **Wazuh SIEM**, simulação de at
 | Fase | Descrição | Estado |
 |---|---|---|
 | 1 | Montagem do laboratório e rede isolada | Concluída |
-| 2 | Wazuh: agentes, Sysmon e monitorização | Por fazer |
+| 2 | Wazuh: agentes, Sysmon e monitorização | Concluída |
 | 3 | Simulação de ataques (Nmap, brute force, Atomic Red Team) | Por fazer |
 | 4 | Deteção, análise e relatórios de incidente | Por fazer |
 | 5 | Melhorias (automação de resposta, pfSense, integrações) | Por fazer |
@@ -36,11 +36,13 @@ Todas as máquinas partilham a rede isolada `192.168.56.0/24`. O diagrama comple
 - Oracle VirtualBox
 - Wazuh 4.14.11 (SIEM)
 - Kali Linux
+- Sysmon (configuração SwiftOnSecurity)
 - Windows 11 Enterprise (avaliação), Ubuntu Server, Metasploitable
 
 ## Documentação
 
 - [Fase 1: Montagem do laboratório](docs/fase1-laboratorio.md)
+- [Fase 2: Monitorização com Wazuh](docs/fase2-monitorizacao.md)
 
 ## Estrutura do repositório
 
